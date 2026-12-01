@@ -9,7 +9,7 @@
   <div class="contact-links">
     <p>
       <strong>Email:</strong>
-      <a href="mailto:YOUR_EMAIL@gmail.com">Contact Me</a>
+      <a href="mailto:darrshan.naik@gmail.com">Contact Me</a>
     </p>
 
     <p>
