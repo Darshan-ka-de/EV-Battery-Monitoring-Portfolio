@@ -4,7 +4,7 @@
       </h2>
 
       <img
-        src="Screenshot%202026-12-01%20105500.png"
+        <img src="./Screenshot 2026-12-01 105500.png" alt="EV Battery Monitoring Hardware" style="width:100%; max-width:700px; border-radius:15px;">
         alt="EV Battery Monitoring Hardware Prototype"
         style="width:100%; max-width:850px; border-radius:15px; border:1px solid #45d6a5;"
       >
