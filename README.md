@@ -1,12 +1,22 @@
-<section id="project-demo">
-  <h2>Project Demo</h2>
+<section id="contact">
+  <h2>Contact Me</h2>
+
   <p>
-    Watch the demonstration of our IoT-based EV Battery Health Monitoring System.
+    I am interested in internships, entry-level jobs,
+    and opportunities in Electronics, IoT and Embedded Systems.
   </p>
 
-  <div style="padding:20px; border:1px solid #444; border-radius:12px;">
-    <h3>EV Battery Monitoring Prototype</h3>
-    <p>Hardware testing, real-time battery monitoring and safety demonstration.</p>
-    <p><strong>Project Video:</strong> Coming Soon</p>
+  <div class="contact-links">
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:YOUR_EMAIL@gmail.com">Contact Me</a>
+    </p>
+
+    <p>
+      <strong>GitHub:</strong>
+      <a href="https://github.com/Darshan-ka-de" target="_blank">
+        Visit My GitHub
+      </a>
+    </p>
   </div>
 </section>
