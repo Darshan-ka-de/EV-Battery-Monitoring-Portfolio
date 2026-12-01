@@ -1,24 +1,35 @@
-<div class="project-description">
-  <h2>About the Project</h2>
-  <p>
-    This project is an IoT-based Electric Vehicle (EV) battery monitoring
-    system designed to monitor battery voltage, current, temperature, and
-    overall battery condition in real time.
-  </p>
+<section id="hardware">
+  <h2>Hardware Components</h2>
 
-  <p>
-    The system uses an ESP32 microcontroller and sensors to collect battery
-    data and display the information on a monitoring dashboard. It also
-    provides safety alerts for abnormal conditions to improve battery safety
-    and performance.
-  </p>
+  <div class="components">
+    <div class="component-card">
+      <h3>ESP32</h3>
+      <p>Main microcontroller used to collect sensor data and control the system.</p>
+    </div>
 
-  <h3>Project Objectives</h3>
-  <ul>
-    <li>Monitor battery voltage, current, and temperature.</li>
-    <li>Display battery data in real time.</li>
-    <li>Monitor battery health and performance.</li>
-    <li>Provide alerts for unsafe battery conditions.</li>
-    <li>Explore cloud-based battery health prediction.</li>
-  </ul>
-</div>
+    <div class="component-card">
+      <h3>Voltage Sensor</h3>
+      <p>Measures the battery voltage.</p>
+    </div>
+
+    <div class="component-card">
+      <h3>ACS712 Current Sensor</h3>
+      <p>Measures the battery current.</p>
+    </div>
+
+    <div class="component-card">
+      <h3>DS18B20 Temperature Sensor</h3>
+      <p>Measures battery temperature.</p>
+    </div>
+
+    <div class="component-card">
+      <h3>TFT Display</h3>
+      <p>Displays battery monitoring information.</p>
+    </div>
+
+    <div class="component-card">
+      <h3>Relay Module</h3>
+      <p>Controls the motor load during safety conditions.</p>
+    </div>
+  </div>
+</section>
