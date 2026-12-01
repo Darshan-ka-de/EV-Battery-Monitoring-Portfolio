@@ -1,22 +1,7 @@
-<section id="contact">
-  <h2>Contact Me</h2>
-
-  <p>
-    I am interested in internships, entry-level jobs,
-    and opportunities in Electronics, IoT and Embedded Systems.
-  </p>
-
-  <div class="contact-links">
-    <p>
-      <strong>Email:</strong>
-      <a href="mailto:darrshan.naik@gmail.com">Contact Me</a>
-    </p>
-
-    <p>
-      <strong>GitHub:</strong>
-      <a href="https://github.com/Darshan-ka-de" target="_blank">
-        Visit My GitHub
-      </a>
-    </p>
-  </div>
-</section>
+<div style="text-align:center; margin:30px;">
+  <a href="./YOUR_RESUME_FILENAME.pdf" download
+     style="background:#16a34a; color:white; padding:15px 25px;
+     border-radius:10px; text-decoration:none; font-weight:bold;">
+    Download My Resume
+  </a>
+</div>
