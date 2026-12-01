@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EV Battery Monitoring | Project Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #08111f;
+      color: #eaf2ff;
+      line-height: 1.6;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    header {
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1e3048;
+    }
+
+    .logo {
+      color: #45d6a5;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #c7d5e8;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #45d6a5;
+    }
+
+    .hero {
+      padding: 90px 8%;
+      background: linear-gradient(135deg, #0b1c32, #102a40);
+    }
+
+    .tag {
+      color: #45d6a5;
+      letter-spacing: 2px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: 44px;
+      line-height: 1.2;
+      margin: 20px 0;
+      max-width: 800px;
+    }
+
+    h1 span {
+      color: #45d6a5;
+    }
+
+    .hero p {
+      max-width: 700px;
+      color: #b5c5d9;
+      font-size: 17px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin: 5px 8px 5px 0;
+      font-weight: bold;
+    }
+
+    .primary {
+      background: #45d6a5;
+      color: #08111f;
+    }
+
+    .secondary {
+      border: 1px solid #45d6a5;
+      color: #45d6a5;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .section-title span {
+      color: #45d6a5;
+    }
+
+    .description {
+      color: #b5c5d9;
+      max-width: 850px;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #101e30;
+      border: 1px solid #22364f;
+      padding: 24px;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      color: #45d6a5;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #b5c5d9;
+      font-size: 14px;
+    }
+
+    .steps {
+      border-left: 2px solid #45d6a5;
+      padding-left: 25px;
+    }
+
+    .step {
+      margin-bottom: 25px;
+    }
+
+    .step h3 {
+      color: #45d6a5;
+      margin-bottom: 5px;
+    }
+
+    .step p {
+      color: #b5c5d9;
+    }
+
+    .project-box {
+      background: #102a40;
+      border: 1px solid #294761;
+      padding: 30px;
+      border-radius: 14px;
+    }
+
+    .project-box p {
+      color: #b5c5d9;
+      margin: 10px 0;
+    }
+
+    .highlight {
+      color: #45d6a5;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 8%;
+      border-top: 1px solid #1e3048;
+      color: #8da4bd;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">EV BATTERY PROJECT</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#hardware">Hardware</a>
+      <a href="#working">Working</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="tag">ECE MAJOR PROJECT | IoT | EMBEDDED SYSTEMS</div>
+
+    <h1>
+      IoT-Based EV Battery<br>
+      <span>Health Monitoring</span>
+    </h1>
+
+    <p>
+      A smart battery monitoring system designed to monitor battery
+      parameters in real time, provide cloud-based monitoring,
+      predict battery health and improve safety using IoT technology.
+    </p>
+
+    <div class="buttons">
+      <a href="#about" class="btn primary">Explore Project</a>
+      <a href="#hardware" class="btn secondary">Hardware Details</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">Project <span>Overview</span></h2>
+
+    <p class="description">
+      Electric vehicle batteries require continuous monitoring to ensure
+      safe and reliable operation. This project uses an ESP32
+      microcontroller and sensors to monitor battery voltage, current
+      and temperature. The collected data can be displayed locally
+      and transmitted to a cloud dashboard for remote monitoring.
+      The system also includes safety alerts and battery health
+      prediction features.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Real-Time Monitoring</h3>
+        <p>Monitor battery voltage, current and temperature values.</p>
+      </div>
+
+      <div class="card">
+        <h3>IoT Connectivity</h3>
+        <p>Send battery monitoring data to an online dashboard.</p>
+      </div>
+
+      <div class="card">
+        <h3>Battery Prediction</h3>
+        <p>Analyze battery parameters for battery health prediction.</p>
+      </div>
+
+      <div class="card">
+        <h3>Safety System</h3>
+        <p>Generate alerts for abnormal conditions and safety events.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hardware">
+    <h2 class="section-title">Hardware <span>Components</span></h2>
+
+    <p class="description">
+      The project uses the following electronic components for battery
+      monitoring, processing, display and safety control.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>ESP32</h3>
+        <p>Main controller used for sensor data collection and wireless communication.</p>
+      </div>
+
+      <div class="card">
+        <h3>LiFePO4 Battery</h3>
+        <p>Battery source used for the monitoring prototype.</p>
+      </div>
+
+      <div class="card">
+        <h3>Voltage Sensor</h3>
+        <p>Measures the battery voltage.</p>
+      </div>
+
+      <div class="card">
+        <h3>ACS712 Sensor</h3>
+        <p>Measures current flowing in the system.</p>
+      </div>
+
+      <div class="card">
+        <h3>DS18B20</h3>
+        <p>Measures battery temperature.</p>
+      </div>
+
+      <div class="card">
+        <h3>TFT Display</h3>
+        <p>Displays battery parameters locally.</p>
+      </div>
+
+      <div class="card">
+        <h3>Relay & Motor</h3>
+        <p>Used for load control and demonstration of the safety system.</p>
+      </div>
+
+      <div class="card">
+        <h3>Buzzer & LEDs</h3>
+        <p>Provides visual and audible alerts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="working">
+    <h2 class="section-title">How the System <span>Works</span></h2>
+
+    <div class="steps">
+      <div class="step">
+        <h3>01 — Data Collection</h3>
+        <p>Sensors measure battery voltage, current and temperature.</p>
+      </div>
+
+      <div class="step">
+        <h3>02 — Processing</h3>
+        <p>The ESP32 reads the sensor values and processes the data.</p>
+      </div>
+
+      <div class="step">
+        <h3>03 — Display</h3>
+        <p>Battery parameters are shown on the TFT display.</p>
+      </div>
+
+      <div class="step">
+        <h3>04 — Cloud Monitoring</h3>
+        <p>Data is transmitted to the cloud dashboard for remote viewing.</p>
+      </div>
+
+      <div class="step">
+        <h3>05 — Safety & Prediction</h3>
+        <p>The system provides alerts for abnormal conditions and supports battery health prediction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo">
+    <h2 class="section-title">Project <span>Demonstration</span></h2>
+
+    <div class="project-box">
+      <h3>Project Demo Video</h3>
+      <p>
+        A demonstration video of the hardware, battery monitoring,
+        dashboard and safety functions will be added here.
+      </p>
+
+      <p class="highlight">
+        Demo video coming soon.
+      </p>
+
+      <h3 style="margin-top:25px;">Project Documents</h3>
+      <p>Project report, circuit diagram and presentation can be added here.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Project <span>Developer</span></h2>
+
+    <div class="project-box">
+      <h3>Darshan Naik</h3>
+      <p>Electronics & Communication Engineering Student</p>
+      <p>Kalpataru Institute of Technology, Tiptur</p>
+      <p>Major Project: IoT-Based EV Battery Health Monitoring</p>
+
+      <!-- Add your email or LinkedIn link here later -->
+    </div>
+  </section>
+
+  <footer>
+    <p>ECE Major Project Portfolio | EV Battery Health Monitoring</p>
+    <p>Designed and developed as an engineering project portfolio.</p>
+  </footer>
+
+</body>
+</html>
